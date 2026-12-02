@@ -5,3 +5,5 @@ gilbert_log.txt
 # Python cache
 __pycache__/
 *.py[cod]
+
+file_layout.md
